@@ -29,7 +29,7 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace "silabel_simbada.hstkab.go.id"
+    namespace "id.go.balangankab.simandorapp"
     compileSdkVersion 36
     ndkVersion "27.0.12077973"
 
@@ -47,7 +47,7 @@ android {
     }
 
     defaultConfig {
-        applicationId "silabel_simbada.hstkab.go.id"
+        applicationId "id.go.balangankab.simandorapp"
         minSdkVersion flutter.minSdkVersion
         targetSdkVersion 36
         versionCode flutterVersionCode.toInteger()

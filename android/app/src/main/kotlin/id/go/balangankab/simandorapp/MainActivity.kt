@@ -1,4 +1,4 @@
-package silabel_simbada.hstkab.go.id
+package id.go.balangankab.simandorapp
 
 import io.flutter.embedding.android.FlutterActivity
 
